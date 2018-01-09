@@ -11,7 +11,7 @@ Make sure you are running the latest version of ODE. [This article](http://ode.n
 
 [These steps](http://ode.ninja/create-a-data-vault-with-ode-v5/) will help you with creating the databases for data vault.
 
-Follow [these steps](http://ode.ninja/preparation-for-data-vault-modeling/) to configure new data source. Once this is done, you can create as many ensembles as you want using the same source database. Use [this article](http://ode.ninja/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v5/) to configure a Hub and Satellite. Then use [this article](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to configure a Link.
+Follow [these steps](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Preparation-for-Data-Vault-Modeling) to configure new data source. Once this is done, you can create as many ensembles as you want using the same source database. Use [this article](http://ode.ninja/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v5/) to configure a Hub and Satellite. Then use [this article](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to configure a Link.
 
 Refer a [quick start](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to build your first Data Vault ensemble based on the Adventure Works table in a few minutes.
 
@@ -27,18 +27,18 @@ Once your Data Vault is up and running, use [this article](http://ode.ninja/how-
 # Other Cool Features
 Use [Metrics Vault](http://ode.ninja/metrics-vault/) to audit and capture all the pretty data about your Data Vaults.
 
-Any two Data Vault objects could be <[reconciled against each other](http://ode.ninja/reconcile-tables-using-ode-v4/), just let ODE know how to match fields from both sides.
+Any two Data Vault objects could be [reconciled against each other](http://ode.ninja/reconcile-tables-using-ode-v4/), just let ODE know how to match fields from both sides.
 
-ODE supports data loads from another data source server via SQL Server Integration Services. [This article describes](http://ode.ninja/ssis-packages-data-load-type/) how to generate SSIS packages with BIML scripts.
+ODE supports data loads from another data source server via SQL Server Integration Services. [This article describes](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/SSIS-Packages-Data-Load-Type) how to generate SSIS packages with BIML scripts.
 
-SSIS package load supports MS SQL Server Change data capture. We have also enabled CDC within the ODE, [read here about ODE CDC](http://ode.ninja/satellite-change-data-capture-functions/). [This article](http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/) provides you with an example of how ODE CDC could help.
+SSIS package load supports MS SQL Server Change data capture. We have also enabled CDC within the ODE, [read here about ODE CDC](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Satellite-Change-Data-Capture-Functions). [This article](http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/) provides you with an example of how ODE CDC could help.
 
 # Frequently Asked Questions
 Got stuck? Maybe one of the following articles could help.
 
 ### ODE Config Structure
 
-[ODE Config Entity Relationship Diagram](http://ode.ninja/ode-v5-entity-relationship-diagram/)
+[ODE Config Entity Relationship Diagram](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/ODE-Entity-Relationship-Diagram)
 
 ### Hubs
 [Should Business Keys be Stored as Concatenated Keys or Separate Fields in the Hub?](http://ode.ninja/should-business-keys-be-stored-as-concatenated-keys-or-separate-fields-in-the-hub/)
@@ -65,6 +65,7 @@ Got stuck? Maybe one of the following articles could help.
 [How To Do a Full Release](http://ode.ninja/how-to-do-a-full-release/)<br />
 [How To Do an Incremental Release](http://ode.ninja/how-to-do-an-incremental-release/)<br />
 [How To Back Out a Release?](http://ode.ninja/how-to-back-out-a-release/)<br />
+[How to Release Often without much trouble](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Release-Config-with-SSIS-package)
 
 ### Business rules
 [How To Version Business Rules](http://ode.ninja/version-business-rules-in-ode-v4/)
