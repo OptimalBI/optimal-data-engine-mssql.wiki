@@ -1,0 +1,76 @@
+# Data Vault with ODE
+Data Vault is a Data Warehousing methodology. Learn more about it [here](http://ode.ninja/data-vault/). ODE is a config-driven engine for building and managing Data Vaults.
+
+At the moment ODE only works with MS SQL Server. Refer [here](http://ode.ninja/how-to-install-optimal-data-engine-microsoft-sql/) for the latest ODE installation.
+
+# Modelling a Data Vault with ODE
+Refer [our approach](http://ode.ninja/big-list-of-standards/) for ODE Data Vault structure. This article describes ODE DV objects naming convention you can follow.
+
+# Configuring with ODE
+Make sure you are running the latest version of ODE. [This article](http://ode.ninja/what-is-my-current-ode-version/) helps if you have ODE installed, but you don’t know its version. If your version is ODE v2 or v4, some of the following articles are irrelevant to you. Either [upgrade](http://ode.ninja/how-to-upgrade-ode/) to the latest version or use scripts that match your version: [ODE v2 scripts](http://ode.ninja/building-a-data-vault-with-ode-v2/), [ODE v4 scripts](http://ode.ninja/building-a-data-vault-with-ode-v4/).
+
+[These steps](http://ode.ninja/create-a-data-vault-with-ode-v5/) will help you with creating the databases for data vault.
+
+Follow [these steps](http://ode.ninja/preparation-for-data-vault-modeling/) to configure new data source. Once this is done, you can create as many ensembles as you want using the same source database. Use [this article](http://ode.ninja/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v5/) to configure a Hub and Satellite. Then use [this article](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to configure a Link.
+
+Refer a [quick start](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to build your first Data Vault ensemble based on the Adventure Works table in a few minutes.
+
+# Managing the Data Vault with ODE
+Once Data Vault is configured, [build physical tables](http://ode.ninja/how-to-create-missing-vault-objects/).
+
+ODE engine allows [scheduling the data loads](http://ode.ninja/task-scheduling/) and [releasing configuration](http://ode.ninja/configuration-release-management/) to another environment.
+
+[Query builder](http://ode.ninja/query-builder/) could help with selecting the data from Data Vault.
+
+Once your Data Vault is up and running, use [this article] (http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/) to monitor data loads and troubleshoot exceptions.
+
+# Other Cool Features
+Use [Metrics Vault](http://ode.ninja/metrics-vault/) to audit and capture all the pretty data about your Data Vaults.
+
+Any two Data Vault objects could be <[reconciled against each other](http://ode.ninja/reconcile-tables-using-ode-v4/), just let ODE know how to match fields from both sides.
+
+ODE supports data loads from another data source server via SQL Server Integration Services. [This article describes](http://ode.ninja/ssis-packages-data-load-type/) how to generate SSIS packages with BIML scripts.
+
+SSIS package load supports MS SQL Server Change data capture. We have also enabled CDC within the ODE, [read here about ODE CDC](http://ode.ninja/satellite-change-data-capture-functions/). [This article](http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/) provides you with an example of how ODE CDC could help.
+
+# Frequently Asked Questions
+Got stuck? Maybe one of the following articles could help.
+
+### ODE Config Structure
+
+[ODE Config Entity Relationship Diagram](http://ode.ninja/ode-v5-entity-relationship-diagram/)
+
+### Hubs
+[Should Business Keys be Stored as Concatenated Keys or Separate Fields in the Hub?](http://ode.ninja/should-business-keys-be-stored-as-concatenated-keys-or-separate-fields-in-the-hub/)
+
+### Links
+[How To Implement a Link in ODE?](http://ode.ninja/how-to-implement-link-in-ode/)<br />
+[How To Implement Same-As or Hierarchical Link](http://ode.ninja/how-to-implement-same-as-link/)<br />
+[Where do you Store Point in Time for Information for a Link](http://ode.ninja/where-do-you-store-point-in-time-for-information-for-a-link/)<br />
+[Why do Queries, used to load Links often use DISTINCT?](http://ode.ninja/why-do-queries-used-to-load-links-often-use-distinct/)
+
+### Satellites
+[How To Create Calculated Fields](http://ode.ninja/create-calculated-att-in-ode-v4/)<br />
+[How Does ODE Deal with Start / End Dating of Satellites](http://ode.ninja/how-does-ode-deal-with-start-end-dating-of-satellites/)<br />
+[Should the Business Keys be retained on the Satellite?](http://ode.ninja/should-the-source-system-table-keys-be-retained-on-the-satellite/)<br />
+[What are Tombstone Rows and why does ODE have them?](http://ode.ninja/what-are-tombstone-rows-and-why-does-ode-have-them/)<br />
+[Why do we use specify a Unique Row Key on Satellite Tables?](http://ode.ninja/why-do-we-use-specify-a-unique-row-key-on-satellite-tables/)<br />
+[Why do we Record the Source of each Row in a Satellite?](http://ode.ninja/why-do-we-record-the-source-of-each-row-in-a-satellite/)<br />
+[Why do we Capture all Column Detail in the Configuration Database?](http://ode.ninja/why-do-we-capture-all-column-detail-in-the-configuration-database/)
+
+### Delta load
+[How To Implement Delta Load](http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/)
+
+### Release
+[How To Do a Full Release](http://ode.ninja/how-to-do-a-full-release/)<br />
+[How To Do an Incremental Release](http://ode.ninja/how-to-do-an-incremental-release/)<br />
+[How To Back Out a Release?](http://ode.ninja/how-to-back-out-a-release/)<br />
+
+### Business rules
+[How To Version Business Rules](http://ode.ninja/version-business-rules-in-ode-v4/)
+
+### Physical tables
+[How to Create Missing Vault Objects](http://ode.ninja/how-to-create-missing-vault-objects/)
+
+### Administration
+[How To Monitor and Troubleshoot Data Loads?](http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/)
