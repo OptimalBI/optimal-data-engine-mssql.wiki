@@ -22,7 +22,7 @@ ODE engine allows [scheduling the data loads](http://ode.ninja/task-scheduling/)
 
 [Query builder](http://ode.ninja/query-builder/) could help with selecting the data from Data Vault.
 
-Once your Data Vault is up and running, use [this article] (http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/) to monitor data loads and troubleshoot exceptions.
+Once your Data Vault is up and running, use [this article](http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/) to monitor data loads and troubleshoot exceptions.
 
 # Other Cool Features
 Use [Metrics Vault](http://ode.ninja/metrics-vault/) to audit and capture all the pretty data about your Data Vaults.
