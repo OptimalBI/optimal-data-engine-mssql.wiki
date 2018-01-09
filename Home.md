@@ -1,5 +1,5 @@
 # Data Vault with ODE
-Data Vault is a Data Warehousing methodology. Learn more about it [here](http://ode.ninja/data-vault/). ODE is a config-driven engine for building and managing Data Vaults.
+Data Vault is a Data Warehousing methodology. Learn more about it [here](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Data-Vault). ODE is a config-driven engine for building and managing Data Vaults.
 
 At the moment ODE only works with MS SQL Server. Refer [here](http://ode.ninja/how-to-install-optimal-data-engine-microsoft-sql/) for the latest ODE installation.
 
