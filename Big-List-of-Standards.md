@@ -67,8 +67,8 @@ Raw and Business Vaults objects get separated by the naming convention.
 </tbody>
 </table>
 
-<h2>Release Number</h2>
-Each configuration record must have a release key. Release number is composed from the Sprint start date and the next available sequence number. E.g. 2016082201, 2016082202. Release could include different types of configuration records. Make release as small as possible. At the end of the Sprint all the finished releases should be <a href="http://ode.ninja/how-to-do-an-incremental-release/">pushed to the next environment</a>, e.g. from DEV to TEST. Unfinished releases could be backed out or renamed with the new Sprint sequence number.
+## Release Number
+Each configuration record must have a release key. Release number is composed from the Sprint start date and the next available sequence number. E.g. 2016082201, 2016082202. Release could include different types of configuration records. Make release as small as possible. At the end of the Sprint all the finished releases should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-an-Incremental-Release">pushed to the next environment</a>, e.g. from DEV to TEST. Unfinished releases could be backed out or renamed with the new Sprint sequence number.
 <h2>Change Management</h2>
 Although any ETL tool is acceptable, generally business logic is implemented via the stored procedures in Stage area. Don't use views. Stage procedure has the same name as satellite with the "usp_" prefix. Stored procedure populates the stage table of the same name. Stored procedures code is versioned by Git.
 
@@ -77,14 +77,14 @@ Typically stored procedure includes:
  	<li>Drop the stage table code.</li>
  	<li>Common table expressions with all the source tables for the query.</li>
  	<li>Select statement that writes data into the stage table. All the column transformations happen here.</li>
- 	<li>Stage table could have one input parameter in the case where the same<a href="http://ode.ninja/how-to-implement-delta-load/"> procedure supports Full and Delta load.</a></li>
+ 	<li>Stage table could have one input parameter in the case where the same<a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-CDC-Load-for-Business-Satellite"> procedure supports Full and Delta load.</a></li>
  	<li>Convert all source fields to the required data type explicitly.</li>
 </ul>
 Business stage table includes only those source fields which are required to be in the Data Vault. All the stage tables have a field <span class="pl-s">dv_stage_datetime</span> defaulted to the stage table load timestamp. This field is required for the audit purpose only and is excluded from the configuration.
 
-If business rule has been changed significantly, stored procedure and staging table get versioned within the database. New copy of the staging object gets the version number suffix, e.g. "_v001". Dependent Vault objects are switched to the <a href="http://ode.ninja/how-to-version-business-rules/">new version of stage table</a>. In case if objects require to be switched off, flag it as "retired" in configuration and change the stored procedure to stop populating the object with data.
+If business rule has been changed significantly, stored procedure and staging table get versioned within the database. New copy of the staging object gets the version number suffix, e.g. "_v001". Dependent Vault objects are switched to the <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Version-Business-Rules">new version of stage table</a>. In case if objects require to be switched off, flag it as "retired" in configuration and change the stored procedure to stop populating the object with data.
 <h2>Scheduling the Load</h2>
-Stage tables should be <a href="http://ode.ninja/task-scheduling/">scheduled to update</a> the Data Vault. Scheduled tables are loaded in parallel. Most of the tables are supposed to run in the queue "001"; queue "002" is for heavy tables with complicate business logic. There could be a one or multiple schedules. For example, load all the Raw tables in the first schedule and start applying business rules after that. However, schedule hierarchy guarantees the correct load order within the load.
+Stage tables should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling">scheduled to update</a> the Data Vault. Scheduled tables are loaded in parallel. Most of the tables are supposed to run in the queue "001"; queue "002" is for heavy tables with complicate business logic. There could be a one or multiple schedules. For example, load all the Raw tables in the first schedule and start applying business rules after that. However, schedule hierarchy guarantees the correct load order within the load.
 
 Schedule itself should be initiated by SQL Agent or any external trigger.
 <h2>Miscellaneous</h2>
