@@ -69,4 +69,4 @@ ODE Provides a number of Procedures to assist with Releasing Configuration Data.
 </ul>
 &nbsp;
 
-Check step-by-step manual on <a href="http://ode.ninja/how-to-do-an-incremental-release/">how to do an incremental release here</a> and <a href="http://ode.ninja/how-to-do-a-full-release/">how to do a full release here</a>.
+Check step-by-step manual on <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-an-Incremental-Release">how to do an incremental release here</a> and <a href="http://ode.ninja/how-to-do-a-full-release/">how to do a full release here</a>.
