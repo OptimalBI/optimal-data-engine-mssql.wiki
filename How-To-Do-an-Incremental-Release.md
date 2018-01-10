@@ -59,4 +59,4 @@ Now ODE_Config has new configuration data copied from another environment. If t
 
 Note that this release process includes ODE_Config objects only, but not staging objects, such as stored procedures. They should be released separately. Microsoft Visual Studio with SQL Server Data Tools could help to do this. Add your staging database to the Visual Studio solution and keep it up to date with your development environment.  Release scripts could be composed by the "Schema compare" tool.
 
-Changed your mind and want to back out the release? Use <a href="http://ode.ninja/how-to-back-out-a-release/">this helper script</a>. Or read how to <a href="http://ode.ninja/how-to-do-a-full-release/">synchronise two ODE environments</a>.
+Changed your mind and want to back out the release? Use <a href="http://ode.ninja/how-to-back-out-a-release/">this helper script</a>. Or read how to <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-a-Full-Release">synchronise two ODE environments</a>.
