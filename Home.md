@@ -7,16 +7,16 @@ At the moment ODE only works with MS SQL Server. Refer [here](https://github.com
 Refer [our approach](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Big-List-of-Standards) for ODE Data Vault structure. This article describes ODE DV objects naming convention you can follow.
 
 # Configuring with ODE
-Make sure you are running the latest version of ODE. [This article](http://ode.ninja/what-is-my-current-ode-version/) helps if you have ODE installed, but you don’t know its version. If your version is ODE v2 or v4, some of the following articles are irrelevant to you. Either [upgrade](http://ode.ninja/how-to-upgrade-ode/) to the latest version or use scripts that match your version: [ODE v2 scripts](http://ode.ninja/building-a-data-vault-with-ode-v2/), [ODE v4 scripts](http://ode.ninja/building-a-data-vault-with-ode-v4/).
+Make sure you are running the latest version of ODE. [This article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/What-Is-My-Current-ODE-Version%3F) helps if you have ODE installed, but you don’t know its version. If your version is ODE v2 or v4, some of the following articles are irrelevant to you. Either [upgrade](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Upgrade-ODE) to the latest version or use scripts that match your version: [ODE v2 scripts](http://ode.ninja/building-a-data-vault-with-ode-v2/), [ODE v4 scripts](http://ode.ninja/building-a-data-vault-with-ode-v4/).
 
-[These steps](http://ode.ninja/create-a-data-vault-with-ode-v5/) will help you with creating the databases for data vault.
+[These steps](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Create-a-Data-Vault-with-ODE) will help you with creating the databases for data vault.
 
-Follow [these steps](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Preparation-for-Data-Vault-Modeling) to configure new data source. Once this is done, you can create as many ensembles as you want using the same source database. Use [this article](http://ode.ninja/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v5/) to configure a Hub and Satellite. Then use [this article](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to configure a Link.
+Follow [these steps](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Preparation-for-Data-Vault-Modeling) to configure new data source. Once this is done, you can create as many ensembles as you want using the same source database. Use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently) to configure a Hub and Satellite. Then use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Link-and-Satellite-Quickly-and-Efficiently) to configure a Link.
 
-Refer a [quick start](http://ode.ninja/how-to-create-a-link-and-satellite-quickly-and-efficiently-in-ode-v5/) to build your first Data Vault ensemble based on the Adventure Works table in a few minutes.
+Refer a [quick start](http://ode.ninja/quick-start-with-ode-v4/) to build your first Data Vault ensemble based on the Adventure Works table in a few minutes.
 
 # Managing the Data Vault with ODE
-Once Data Vault is configured, [build physical tables](http://ode.ninja/how-to-create-missing-vault-objects/).
+Once Data Vault is configured, [build physical tables](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects).
 
 ODE engine allows [scheduling the data loads](http://ode.ninja/task-scheduling/) and [releasing configuration](http://ode.ninja/configuration-release-management/) to another environment.
 
@@ -62,8 +62,8 @@ Got stuck? Maybe one of the following articles could help.
 [How To Implement Delta Load](http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/)
 
 ### Release
-[How To Do a Full Release](http://ode.ninja/how-to-do-a-full-release/)<br />
-[How To Do an Incremental Release](http://ode.ninja/how-to-do-an-incremental-release/)<br />
+[How To Do a Full Release](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-a-Full-Release)<br />
+[How To Do an Incremental Release](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-an-Incremental-Release)<br />
 [How To Back Out a Release?](http://ode.ninja/how-to-back-out-a-release/)<br />
 [How to Release Often without much trouble](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Release-Config-with-SSIS-package)
 
@@ -71,7 +71,7 @@ Got stuck? Maybe one of the following articles could help.
 [How To Version Business Rules](http://ode.ninja/version-business-rules-in-ode-v4/)
 
 ### Physical tables
-[How to Create Missing Vault Objects](http://ode.ninja/how-to-create-missing-vault-objects/)
+[How to Create Missing Vault Objects](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects)
 
 ### Administration
 [How To Monitor and Troubleshoot Data Loads?](http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/)
