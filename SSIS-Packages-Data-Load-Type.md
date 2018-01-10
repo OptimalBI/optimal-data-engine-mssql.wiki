@@ -23,7 +23,9 @@ Now everything is ready for the SSIS package deployment. In the Integration Serv
 
 The only part left is the execution. A few SQL Agent jobs should be created to enable the execution. Create a job called "ODE - Scheduled Task Execution". Add a new step to it to execute the following code against the Config database:
 
-``` EXEC [dv_scheduler].[dv_process_queued_Agent001] ```
+```sql 
+EXEC [dv_scheduler].[dv_process_queued_Agent001] 
+```
 
 Schedule it to run every 10 seconds. This is kind of execution thread. You can create a few of these jobs to execute multiple table loads in parallel if your server have enough resources for that. Separate the execution start time by 1 second between jobs, so that they start every next second instead of starting all at once. These thread will pick up task from the queue, so multiple table loads could run in parallel.
 
@@ -31,6 +33,8 @@ Each generated SSIS package have two load types implemented, full and CDC. Full 
 
 Execute the stored procedure for the schedule: 
 
-``` EXECUTE [dv_scheduler].[dv_process_schedule] 'Full_Load' ```
+```sql
+EXECUTE [dv_scheduler].[dv_process_schedule] 'Full_Load' 
+```
 
 This will execute all the tables in this list, bring data from the source server via SSIS and load the data into the ensembles.
