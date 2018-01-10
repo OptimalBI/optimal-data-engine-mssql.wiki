@@ -4,7 +4,7 @@ Data Vault is a Data Warehousing methodology. Learn more about it [here](https:/
 At the moment ODE only works with MS SQL Server. Refer [here](https://github.com/OptimalBI/optimal-data-engine-mssql) for the latest ODE installation.
 
 # Modelling a Data Vault with ODE
-Refer [our approach](http://ode.ninja/big-list-of-standards/) for ODE Data Vault structure. This article describes ODE DV objects naming convention you can follow.
+Refer [our approach](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Big-List-of-Standards) for ODE Data Vault structure. This article describes ODE DV objects naming convention you can follow.
 
 # Configuring with ODE
 Make sure you are running the latest version of ODE. [This article](http://ode.ninja/what-is-my-current-ode-version/) helps if you have ODE installed, but you don’t know its version. If your version is ODE v2 or v4, some of the following articles are irrelevant to you. Either [upgrade](http://ode.ninja/how-to-upgrade-ode/) to the latest version or use scripts that match your version: [ODE v2 scripts](http://ode.ninja/building-a-data-vault-with-ode-v2/), [ODE v4 scripts](http://ode.ninja/building-a-data-vault-with-ode-v4/).
