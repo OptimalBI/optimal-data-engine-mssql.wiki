@@ -18,14 +18,14 @@ Refer a [quick start](http://ode.ninja/quick-start-with-ode-v4/) to build your f
 # Managing the Data Vault with ODE
 Once Data Vault is configured, [build physical tables](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects).
 
-ODE engine allows [scheduling the data loads](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling) and [releasing configuration](http://ode.ninja/configuration-release-management/) to another environment.
+ODE engine allows [scheduling the data loads](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling) and [releasing configuration](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Configuration-Release-Management) to another environment.
 
-[Query builder](http://ode.ninja/query-builder/) could help with selecting the data from Data Vault.
+[Query builder](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Query-Builder) could help with selecting the data from Data Vault.
 
-Once your Data Vault is up and running, use [this article](http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/) to monitor data loads and troubleshoot exceptions.
+Once your Data Vault is up and running, use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Monitor-and-Troubleshoot-Data-Loads) to monitor data loads and troubleshoot exceptions.
 
 # Other Cool Features
-Use [Metrics Vault](http://ode.ninja/metrics-vault/) to audit and capture all the pretty data about your Data Vaults.
+Use [Metrics Vault](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Metrics-Vault) to audit and capture all the pretty data about your Data Vaults.
 
 Any two Data Vault objects could be [reconciled against each other](http://ode.ninja/reconcile-tables-using-ode-v4/), just let ODE know how to match fields from both sides.
 
