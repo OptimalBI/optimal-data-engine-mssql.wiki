@@ -18,7 +18,7 @@ Refer a [quick start](http://ode.ninja/quick-start-with-ode-v4/) to build your f
 # Managing the Data Vault with ODE
 Once Data Vault is configured, [build physical tables](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects).
 
-ODE engine allows [scheduling the data loads](http://ode.ninja/task-scheduling/) and [releasing configuration](http://ode.ninja/configuration-release-management/) to another environment.
+ODE engine allows [scheduling the data loads](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling) and [releasing configuration](http://ode.ninja/configuration-release-management/) to another environment.
 
 [Query builder](http://ode.ninja/query-builder/) could help with selecting the data from Data Vault.
 
