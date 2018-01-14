@@ -32,12 +32,8 @@ For example:
 
 ```sql
 EXECUTE [dv_scheduler].[dv_source_table_hierarchy_insert]
-@source_system_name         = 'ODE_Business_Vault'
-,@source_table_schema       = 'Stage'
-,@source_table_name         = 'Customer'
-,@prior_source_system_name  = 'AdventureWorks'
-,@prior_source_table_schema = 'Sales'
-,@prior_source_table_name   = 'Customer'
+@source_unique_name         = 'link_SalesDiscount'
+,@prior_source_unique_name  = 'Sales'
 ,@release_number            = 150927
 ```
 
