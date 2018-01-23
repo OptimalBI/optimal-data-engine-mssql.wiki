@@ -41,16 +41,16 @@ Got stuck? Maybe one of the following articles could help.
 [ODE Config Entity Relationship Diagram](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/ODE-Entity-Relationship-Diagram)
 
 ### Hubs
-[Should Business Keys be Stored as Concatenated Keys or Separate Fields in the Hub?](http://ode.ninja/should-business-keys-be-stored-as-concatenated-keys-or-separate-fields-in-the-hub/)
+[Should Business Keys be Stored as Concatenated Keys or Separate Fields in the Hub?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Should-Business-Keys-be-Stored-as-Concatenated-Keys-or-Separate-Fields-in-the-Hub%3F)
 
 ### Links
-[How To Implement a Link in ODE?](http://ode.ninja/how-to-implement-link-in-ode/)<br />
-[How To Implement Same-As or Hierarchical Link](http://ode.ninja/how-to-implement-same-as-link/)<br />
-[Where do you Store Point in Time for Information for a Link](http://ode.ninja/where-do-you-store-point-in-time-for-information-for-a-link/)<br />
-[Why do Queries, used to load Links often use DISTINCT?](http://ode.ninja/why-do-queries-used-to-load-links-often-use-distinct/)
+[How To Implement a Link in ODE?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-a-Link-in-ODE%3F)<br />
+[How To Implement Same-As or Hierarchical Link](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-Same-As-Link)<br />
+[Where do you Store Point in Time for Information for a Link](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Where-do-you-Store-Point-in-Time-for-Information-for-a-Link)<br />
+[Why do Queries, used to load Links often use DISTINCT?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-Queries,-used-to-load-Links-often-use-DISTINCT%3F)
 
 ### Satellites
-[How To Create Calculated Fields](http://ode.ninja/create-calculated-att-in-ode-v4/)<br />
+[How To Create Calculated Fields](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Create-a-Calculated-Field)<br />
 [How Does ODE Deal with Start / End Dating of Satellites](http://ode.ninja/how-does-ode-deal-with-start-end-dating-of-satellites/)<br />
 [Should the Business Keys be retained on the Satellite?](http://ode.ninja/should-the-source-system-table-keys-be-retained-on-the-satellite/)<br />
 [What are Tombstone Rows and why does ODE have them?](http://ode.ninja/what-are-tombstone-rows-and-why-does-ode-have-them/)<br />
