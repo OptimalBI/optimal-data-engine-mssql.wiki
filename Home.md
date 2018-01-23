@@ -51,7 +51,7 @@ Got stuck? Maybe one of the following articles could help.
 
 ### Satellites
 [How To Create Calculated Fields](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Create-a-Calculated-Field)<br />
-[How Does ODE Deal with Start / End Dating of Satellites](http://ode.ninja/how-does-ode-deal-with-start-end-dating-of-satellites/)<br />
+[How Does ODE Deal with Start / End Dating of Satellites](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-Does-ODE-Deal-with-Start---End-Dating-of-Satellites)<br />
 [Should the Business Keys be retained on the Satellite?](http://ode.ninja/should-the-source-system-table-keys-be-retained-on-the-satellite/)<br />
 [What are Tombstone Rows and why does ODE have them?](http://ode.ninja/what-are-tombstone-rows-and-why-does-ode-have-them/)<br />
 [Why do we use specify a Unique Row Key on Satellite Tables?](http://ode.ninja/why-do-we-use-specify-a-unique-row-key-on-satellite-tables/)<br />
