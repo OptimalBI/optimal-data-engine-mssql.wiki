@@ -52,26 +52,26 @@ Got stuck? Maybe one of the following articles could help.
 ### Satellites
 [How To Create Calculated Fields](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Create-a-Calculated-Field)<br />
 [How Does ODE Deal with Start / End Dating of Satellites](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-Does-ODE-Deal-with-Start---End-Dating-of-Satellites)<br />
-[Should the Business Keys be retained on the Satellite?](http://ode.ninja/should-the-source-system-table-keys-be-retained-on-the-satellite/)<br />
-[What are Tombstone Rows and why does ODE have them?](http://ode.ninja/what-are-tombstone-rows-and-why-does-ode-have-them/)<br />
-[Why do we use specify a Unique Row Key on Satellite Tables?](http://ode.ninja/why-do-we-use-specify-a-unique-row-key-on-satellite-tables/)<br />
-[Why do we Record the Source of each Row in a Satellite?](http://ode.ninja/why-do-we-record-the-source-of-each-row-in-a-satellite/)<br />
-[Why do we Capture all Column Detail in the Configuration Database?](http://ode.ninja/why-do-we-capture-all-column-detail-in-the-configuration-database/)
+[Should the Business Keys be retained on the Satellite?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Should-the-Business-Keys-be-retained-on-the-Satellite%3F)<br />
+[What are Tombstone Rows and why does ODE have them?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/What-are-Tombstone-Rows-and-why-does-ODE-have-them%3F)<br />
+[Why do we use specify a Unique Row Key on Satellite Tables?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-we-use-specify-a-Unique-Row-Key-on-Satellite-Tables%3F)<br />
+[Why do we Record the Source of each Row in a Satellite?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-we-Record-the-Source-of-each-Row-in-a-Satellite%3F)<br />
+[Why do we Capture all Column Detail in the Configuration Database?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-we-Capture-all-Column-Detail-in-the-Configuration-Database%3F)
 
 ### Delta load
-[How To Implement Delta Load](http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/)
+[How To Implement Delta Load](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-CDC-Load-for-Business-Satellite)
 
 ### Release
 [How To Do a Full Release](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-a-Full-Release)<br />
 [How To Do an Incremental Release](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-an-Incremental-Release)<br />
-[How To Back Out a Release?](http://ode.ninja/how-to-back-out-a-release/)<br />
+[How To Back Out a Release?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Back-Out-a-Release%3F)<br />
 [How to Release Often without much trouble](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Release-Config-with-SSIS-package)
 
 ### Business rules
-[How To Version Business Rules](http://ode.ninja/version-business-rules-in-ode-v4/)
+[How To Version Business Rules](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Version-Business-Rules)
 
 ### Physical tables
 [How to Create Missing Vault Objects](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects)
 
 ### Administration
-[How To Monitor and Troubleshoot Data Loads?](http://ode.ninja/how-to-monitor-and-troubleshoot-data-loads/)
+[How To Monitor and Troubleshoot Data Loads?](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Monitor-and-Troubleshoot-Data-Loads)
