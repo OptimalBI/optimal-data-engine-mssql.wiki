@@ -33,6 +33,8 @@ ODE supports data loads from another data source server via SQL Server Integrati
 
 SSIS package load supports MS SQL Server Change data capture. We have also enabled CDC within the ODE, [read here about ODE CDC](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Satellite-Change-Data-Capture-Functions). [This article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-CDC-Load-for-Business-Satellite) provides you with an example of how ODE CDC could help.
 
+Every Data Warehouse has Calendar, also known as Date Dimension. You can download ODE <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Calendar-or-Date-Dimension">default calendar from here</a>.
+
 # Frequently Asked Questions
 Got stuck? Maybe one of the following articles could help.
 
