@@ -1,4 +1,4 @@
-Pre-requisite for creating Data Vault ensembles and links is an ODE Config database installed (refer here for ODE installation instructions), stage and vault databases created and have an audit table in there (<a href="http://ode.ninja/create-a-data-vault-with-ode-v5/">refer here</a> for the Data Vault database installation instructions)
+Pre-requisite for creating Data Vault ensembles and links is an ODE Config database installed (refer here for ODE installation instructions), stage and vault databases created and have an audit table in there (<a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Create-a-Data-Vault-with-ODE">refer here</a> for the Data Vault database installation instructions)
 
 Before you start creating your first hub and satellite with ODE, some preparatory configuration steps are required. These steps are not required to be set up too often, only for the new data sources.
 
@@ -13,7 +13,7 @@ EXECUTE [dv_release].[dv_release_master_insert]
 GO
 ```
 
-Next step is only required if you are planning to [use SSIS functionality](http://ode.ninja/ssis-packages-data-load-type/) for bringing data from another server. If you are using another tool for data acquisition that replicates data to the server where ODE is installed, skip this step. Provide two connection for ODE to know the location and credentials for the source system and the stage database, even if the latter located on the same server where ODE is installed. Note that connection information is not a subject of release. You will need to insert connection details with the same name into another copy of ODE when perform a release.
+Next step is only required if you are planning to [use SSIS functionality](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/SSIS-Packages-Data-Load-Type) for bringing data from another server. If you are using another tool for data acquisition that replicates data to the server where ODE is installed, skip this step. Provide two connection for ODE to know the location and credentials for the source system and the stage database, even if the latter located on the same server where ODE is installed. Note that connection information is not a subject of release. You will need to insert connection details with the same name into another copy of ODE when perform a release.
 
 ```sql
 EXECUTE [dbo].[dv_connection_insert] 
@@ -66,7 +66,7 @@ EXECUTE [dbo].[dv_stage_schema_insert]
 GO 
 ```
 
-The last step is configuing a schedule. Schedule is a list of table to be loaded within the lot. To load the data from source to the data vault ensembles, you just need to start a schedule, all the tables in the list will be processed. Modelling helper scripts allow you to add new table to two schedules, Full and Incremental. Full type of schedule execution loads the current state of data into the data vault structures. After that you can execute incremental loads to load just the changes to the dataset happened after the full load has been performed. Note that incremental logic is not implemented automatically in case if you are not using SSIS functionality. Once schedule is created, it could be added to the SQL Agent job for scheduled start. <a href="http://ode.ninja/task-scheduling/">This article provides</a> a full description of scheduling mechanism.
+The last step is configuing a schedule. Schedule is a list of table to be loaded within the lot. To load the data from source to the data vault ensembles, you just need to start a schedule, all the tables in the list will be processed. Modelling helper scripts allow you to add new table to two schedules, Full and Incremental. Full type of schedule execution loads the current state of data into the data vault structures. After that you can execute incremental loads to load just the changes to the dataset happened after the full load has been performed. Note that incremental logic is not implemented automatically in case if you are not using SSIS functionality. Once schedule is created, it could be added to the SQL Agent job for scheduled start. <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling">This article provides</a> a full description of scheduling mechanism.
 
 ```sql
 EXECUTE [dv_scheduler].[dv_schedule_insert] 
