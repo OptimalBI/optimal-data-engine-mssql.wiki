@@ -86,14 +86,11 @@ Business stage table includes only those source fields which are required to be 
 
 If business rule has been changed significantly, stored procedure and staging table get versioned within the database. New copy of the staging object gets the version number suffix, e.g. "_v001". Dependent Vault objects are switched to the <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Version-Business-Rules">new version of stage table</a>. In case if objects require to be switched off, flag it as "retired" in configuration and change the stored procedure to stop populating the object with data.
 <h2>Scheduling the Load</h2>
-Stage tables should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling">scheduled to update</a> the Data Vault. Scheduled tables are loaded in parallel. Most of the tables are supposed to run in the queue "001"; queue "002" is for heavy tables with complicate business logic. There could be a one or multiple schedules. For example, load all the Raw tables in the first schedule and start applying business rules after that. However, schedule hierarchy guarantees the correct load order within the load.
+Stage tables should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling">scheduled to update</a> the Data Vault. Scheduled tables are loaded in parallel. Most of the tables are supposed to run in the queue "001"; queue "002" is for heavy tables with complicate business logic. However, SSIS packages could only be executed in queue called "Agent001". There could be a one or multiple schedules. For example, load all the Raw tables in the first schedule and start applying business rules after that. However, schedule hierarchy guarantees the correct load order within the load.
 
-Schedule itself should be initiated by SQL Agent or any external trigger.
+Schedule itself should be initiated by SQL Agent or any external trigger. SSIS packages could only be executed by SQL Agent.
 <h2>Miscellaneous</h2>
-Always convert hub key field to a string data type.
-
-All the satellites should be configured to have a columnstore index. However, this feature is only available for SQL Server Enterprise Edition.
-
-Every link has a satellite. Satellite on a link contain hub keys only, no context is allowed.
-
-Good old date dimension is represented by the Date reference ensemble. Hub key is date (not an integer).
+Always convert hub key field to a string data type.<br /><br />
+All the satellites should be configured to have a columnstore index. However, this feature is only available for SQL Server Enterprise Edition. <br /><br />
+Every link has a satellite. Satellite on a link contain hub keys only, no context is allowed.<br /><br />
+Good old date dimension is represented by <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Calendar-or-Date-Dimension">the Date reference ensemble</a>. Hub key is date (not an integer).
