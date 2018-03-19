@@ -83,4 +83,4 @@ EXECUTE [dv_scheduler].[dv_schedule_insert]
 GO  
 ```
 
-Now everything is ready for starting modelling the data vault ensembles. <a href="http://ode.ninja/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v5/">Follow this link</a> to get to the next step of ensemble modelling.
+Now everything is ready for starting modelling the data vault ensembles. <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently">Follow this link</a> to get to the next step of ensemble modelling.
