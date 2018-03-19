@@ -68,7 +68,9 @@ Raw and Business Vaults objects get separated by the naming convention.
 </table>
 
 ## Release Number
-Each configuration record must have a release key. Release number is composed from the Sprint start date and the next available sequence number. E.g. 2016082201, 2016082202. Release could include different types of configuration records. Make release as small as possible. At the end of the Sprint all the finished releases should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-an-Incremental-Release">pushed to the next environment</a>, e.g. from DEV to TEST. Unfinished releases could be backed out or renamed with the new Sprint sequence number.
+Each configuration record must have a release key. Release number is composed from the Sprint start date (YYYYMMDD) and the next available sequence number. E.g. 2016082201, 2016082202. Release could include different types of configuration records. Make release as small as possible. By the end of the Sprint all the finished releases should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-an-Incremental-Release">pushed to the next environment</a>, e.g. from DEV to TEST. Unfinished releases could be backed out or renamed with the new Sprint sequence number.<br />
+Full release number is Sprint start date and 00 as a sequence number or without any sequence number to make it outstanding among incremental release numbers, e.g. 2018031900 or 20180304. Full releases also start from DEV environment for release keys consistency. <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Do-a-Full-Release">Full release process is described here</a>.
+
 <h2>Change Management</h2>
 Although any ETL tool is acceptable, generally business logic is implemented via the stored procedures in Stage area. Don't use views. Stage procedure has the same name as satellite with the "usp_" prefix. Stored procedure populates the stage table of the same name. Stored procedures code is versioned by Git.
 
