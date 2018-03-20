@@ -28,7 +28,7 @@ Add four BIML files to this project, you can find them in the folder "BIMLScript
 
 Edit the first BIML file called  _"Include_10.biml"_.
 <ul>
- 	<li>Put the source system name you have configured for this source. You have created a source system with this name on the preparatory stage and have already used in the ensemble creation script.</li>
+ 	<li>Put in the source system name you have configured for this source. You have created a source system with this name on the preparatory stage and have already used in the ensemble creation script.</li>
  	<li>Put in a table name for the next parameter or leave it set to "ALL". BimlStudio project will generate an SSIS package per all the source tables configured for this source, or re-generate it if it already exists. In case if SSIS packages are required to be generated for a specific list of tables, e.g. for a freshly configured only, provide a comma separated list of tables in this parameter.</li>
  	<li>Put in the connection to ODE Config database. This is where BimlStudio will get the packages metadata from.</li>
  	<li>You can edit the project file name prefix if you want, the default is "DV_".</li>
@@ -55,7 +55,7 @@ EXEC [dv_scheduler].[dv_process_queued_Agent001]
 Schedule it to run every 10 seconds. This is kind of execution thread. You can create a few of these jobs to execute multiple table loads in parallel if your server have enough resources for that. Separate the execution start time by 1 second between jobs, so that they start every next second instead of starting all at once. These threads pick up tasks from the queue, so multiple table loads could run in parallel.
 
 ### Execute Full load to populate the data
-Execute the stored procedure for the schedule: 
+Execute the stored procedure for the schedule you've configured. It was 'Full_load' in the example: 
 
 ```sql
 EXECUTE [dv_scheduler].[dv_process_schedule] 'Full_Load' 
