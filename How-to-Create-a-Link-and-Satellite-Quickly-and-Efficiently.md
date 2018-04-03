@@ -60,6 +60,6 @@ INSERT INTO @Hub_key_list VALUES ('Customer', 'Party', 'PartyID', 'CUST_ID')
 </ul>
 The Code can be found at:
 
-<a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ode_to_mssql_scripts/dbo/Stored%20Procedures/ODE_link_sat_config.sql" target="_blank" rel="noopener">Create_Link.sql</a>
+<a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/dbo/Stored%20Procedures/ODE_link_sat_config.sql">Create_Link.sql</a>
 
-You may also want to check articles about <a href="http://ode.ninja/how-to-implement-link-in-ode/">general theory on link implementation</a> in ODE, <a href="http://ode.ninja/how-to-implement-same-as-link/">how to implement Same-As</a> or hierarchical link and <a href="http://ode.ninja/why-do-queries-used-to-load-links-often-use-distinct/">Why do Queries, used to load Links, often use DISTINCT?</a>
+You may also want to check articles about <a href="http://ode.ninja/how-to-implement-link-in-ode/">general theory on link implementation</a> in ODE, <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-Same-As-Link">how to implement Same-As</a> or hierarchical link and <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-Queries,-used-to-load-Links-often-use-DISTINCT%3F">Why do Queries, used to load Links, often use DISTINCT?</a>
