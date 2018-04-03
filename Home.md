@@ -29,7 +29,7 @@ Use [Metrics Vault](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/
 
 Any two Data Vault objects could be [reconciled against each other](http://ode.ninja/reconcile-tables-using-ode-v4/), just let ODE know how to match fields from both sides.
 
-ODE supports data loads from another data source server via SQL Server Integration Services. [This article describes](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/SSIS-Packages-Data-Load-Type) how to generate SSIS packages with BIML scripts.
+ODE supports data loads from another data source server via SQL Server Integration Services. [This article describes](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/SSIS-Packages-Data-Load-Type) how to generate SSIS packages with BIML scripts. This functionality could be used for [quick semi-automated Persistent Stage Area](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Persistent-Staging-Area-with-ODE) generation.
 
 SSIS package load supports MS SQL Server Change data capture. We have also enabled CDC within the ODE, [read here about ODE CDC](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Satellite-Change-Data-Capture-Functions). [This article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-CDC-Load-for-Business-Satellite) provides you with an example of how ODE CDC could help.
 
