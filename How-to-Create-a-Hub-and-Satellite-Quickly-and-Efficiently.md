@@ -43,4 +43,4 @@ Provide the following parameters to the procedure execution:
  	<li><em>SSISPackageName</em> - Only required if source type is SSIS package. Leave NULL in case of any other type.</li>
  	<li><em>DerivedColumnsList</em> - The list of derived columns, i.e. columns that don't exist in source, but require to be created on the way to ODE. For example, a part of multi-part hub key that represents a source system. Mainly used for SSIS package source type.</li>
 </ul>
-The script can be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ode_to_mssql_scripts/dbo/Stored%20Procedures/ODE_hub_sat_config.sql">found at GitHub</a>.
+The script can be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/dbo/Stored%20Procedures/ODE_hub_sat_config.sql">found at GitHub</a>.
