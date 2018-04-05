@@ -4,6 +4,8 @@ In addition, the procedure can be set to add a Satellite to an existing Hub.
 
 The stored procedure requires a Stage Table to exist, which it uses to obtain the necessary metadata for creating all Configuration details.
 
+The script can be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/dbo/Stored%20Procedures/ODE_hub_sat_config.sql">found at GitHub</a>. It is a part of the <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts">ODE Admin project</a> which is supposed to be installed as an extra database on the same server where ODE Config is located. If you don't want to install the project, replace $(ConfigDatabase) in code with the ODE Config database name before execution.
+
 It expects a Schedule and a suitable Source System to exist in your Configuration. All the preparation steps are <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Preparation-for-Data-Vault-Modeling">described here</a>. This procedure will add source table to the schedule. If the source table has dependencies on other Data Vault tables to be executed first, hierarchy should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling">added manually</a>.
 
 Further, it will create a Release for the Satellite (and if there is one, the Hub), to simplify releasing the newly created Configuration to Test / Production.
@@ -18,6 +20,43 @@ The last part of the script produces a set of useful scripts which can be used t
  	<li>Populate the tables by manual one-off load (Note that you can't execute this script in case if you use SSISPackage as a source type, see below)</li>
  	<li>Select from the tables to check that they have been created and populated as expected.</li>
 </ul>
+
+Code example:
+```sql
+USE [ODE_Admin]
+GO
+
+DECLARE @HubKeyNames [dbo].[dv_column_list]
+INSERT INTO @HubKeyNames VALUES
+('CustomerID')
+DECLARE @DerivedColumnsList [dbo].[dv_column_matching_list]
+
+EXECUTE [dbo].[ODE_hub_sat_config] 
+   @SatelliteOnly = 'Y'
+  ,@SprintDate = 20180329
+  ,@ReleaseReference = 'US-304'
+  ,@ReleaseSource = 'Jira'
+  ,@StageDatabase = 'ODE_Stage'
+  ,@StageSchema = 'Stage'
+  ,@StageTable = 'Sales_CustomerAddress'
+  ,@StageSourceType = 'BespokeProc'
+  ,@StageLoadType = 'Full'
+  ,@StagePassLoadTypeToProc = 0
+  ,@SourceDataFilter = NULL
+  ,@HubName = 'Customer'
+  ,@SatelliteName = 'Sales_CustomerAddress'
+  ,@VaultName = 'ODE_Vault'
+  ,@FullScheduleName = 'DLR_Incremental'
+  ,@IncrementScheduleName = NULL
+  ,@HubKeyNames = @HubKeyNames
+  ,@SourceSystemName = 'AdvWorks'
+  ,@SouceTableSchema = 'Sales'
+  ,@SourceTableName = 'CustomerAddress'
+  ,@SSISPackageName = NULL
+  ,@DerivedColumnsList = @DerivedColumnsList
+GO
+```
+
 Provide the following parameters to the procedure execution:
 <ul>
  	<li><em>SatelliteOnly</em> - only acceptable values are 'Y' and 'N'.When set to "N", the script will create a Hub and Satellite combination. "Y" will cause the script to create a Satellite and hook it up to the specified Hub.</li>
@@ -41,6 +80,5 @@ Provide the following parameters to the procedure execution:
  	<li><em>SouceTableSchema</em> - The schema of the source table. In case of SSIS package source, this should be a schema of the source CDC function.</li>
  	<li><em>SourceTableName</em> - The source table name. In case of SSIS package source, put the table name, SSIS package logic adds required suffixes and prefixes to get to the CDC function automatically.</li>
  	<li><em>SSISPackageName</em> - Only required if source type is SSIS package. Leave NULL in case of any other type.</li>
- 	<li><em>DerivedColumnsList</em> - The list of derived columns, i.e. columns that don't exist in source, but require to be created on the way to ODE. For example, a part of multi-part hub key that represents a source system. Mainly used for SSIS package source type.</li>
+ 	<li><em>DerivedColumnsList</em> - The list of derived columns, i.e. columns that don't exist in source, but require to be created on the way to ODE. For example, a part of multi-part hub key that represents a source system. Mainly used for SSIS package source type. Leave it blank if there is no use for it.</li>
 </ul>
-The script can be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/dbo/Stored%20Procedures/ODE_hub_sat_config.sql">found at GitHub</a>.
