@@ -32,7 +32,7 @@ INSERT INTO @HubKeyNames VALUES
 DECLARE @DerivedColumnsList [dbo].[dv_column_matching_list]
 
 EXECUTE [dbo].[ODE_hub_sat_config] 
-   @SatelliteOnly = 'Y'
+   @SatelliteOnly = 'N'
   ,@SprintDate = 20180329
   ,@ReleaseReference = 'US-304'
   ,@ReleaseSource = 'Jira'
@@ -46,7 +46,7 @@ EXECUTE [dbo].[ODE_hub_sat_config]
   ,@HubName = 'Customer'
   ,@SatelliteName = 'Sales_CustomerAddress'
   ,@VaultName = 'ODE_Vault'
-  ,@FullScheduleName = 'DLR_Incremental'
+  ,@FullScheduleName = 'Full_load'
   ,@IncrementScheduleName = NULL
   ,@HubKeyNames = @HubKeyNames
   ,@SourceSystemName = 'AdvWorks'
@@ -59,7 +59,7 @@ GO
 
 Provide the following parameters to the procedure execution:
 <ul>
- 	<li><em>SatelliteOnly</em> - only acceptable values are 'Y' and 'N'.When set to "N", the script will create a Hub and Satellite combination. "Y" will cause the script to create a Satellite and hook it up to the specified Hub.</li>
+ 	<li><em>SatelliteOnly</em> - only acceptable values are 'Y' and 'N'. When set to "N", the script will create a Hub and Satellite combination. "Y" will cause the script to create a Satellite and hook it up to the specified Hub.</li>
  	<li><em>SprintDate</em> - The Start Date of the current Sprint in Integer yyyymmdd. Script will create a new release sequence number based on that. In case if this release numbering system doesn't work for you, provide any other integer number.</li>
  	<li><em>ReleaseReference</em> - Put the User Story and/or Task numbers for the Satellite which you are building.</li>
  	<li><em>ReleaseSource</em> - system the release reference number refers to e.g. Jira, Rally</li>
