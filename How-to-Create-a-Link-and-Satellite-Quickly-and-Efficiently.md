@@ -6,6 +6,8 @@ Modify this script as required to suit the standards of your installation.
 
 The script requires a Stage Table to exist, which it uses to obtain the necessary meta data for creating all Configuration details.
 
+The Code can be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/dbo/Stored%20Procedures/ODE_link_sat_config.sql">found at GitHub</a>. It is a part of the <a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts">ODE Admin project</a> which is supposed to be installed as an extra database on the same server where ODE Config is located. If you don't want to install the project, replace $(ConfigDatabase) in code with the ODE Config database name before execution.
+
 It expects a Schedule and a suitable Source System to exist in your Configuration (there are example snippets for creating these in the script). This script will add source table to the schedule. If the source table has dependencies on other Data Vault tables to be executed first, hierarchy should be <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling">added manually</a>.
 
 Further, it will create a Release for the Satellite (and if there is one, the Hub), to simplify releasing the newly created Configuration to Test / Production.
@@ -20,6 +22,40 @@ The last part of the script produces a set of useful scripts which can be used t
  	<li>Populate the tables by manual one-off load</li>
  	<li>Select from the tables to check that they have been created and populated as expected.</li>
 </ul>
+
+Code example:
+```sql
+USE [ODE_Admin]
+GO
+
+DECLARE @Hub_key_list [dbo].[dv_link_detail_list]
+INSERT INTO @Hub_key_list VALUES
+('Customer', 'Customer', 'CustomerID', 'CustomerID')
+,('Order', 'Order', 'OrderID', 'SalesOrderID')
+
+EXECUTE [dbo].[ODE_link_sat_config] 
+   @SatelliteOnly = 'N'
+  ,@SprintDate = 20180329
+  ,@ReleaseReference = 'US-304'
+  ,@ReleaseSource = 'Jira'
+  ,@StageDatabase = 'ODE_Stage'
+  ,@StageSchema = 'Stage'
+  ,@StageTable = 'Link_Customer_Orders_Product'
+  ,@StageSourceType = 'BespokeProc'
+  ,@StageLoadType = 'Full'
+  ,@StagePassLoadTypeToProc = 0
+  ,@SourceDataFilter = NULL
+  ,@LinkName = 'Customer_Orders_Product'
+  ,@SatelliteName = 'Link_Customer_Makes_Order'
+  ,@VaultName = 'ODE_Vault'
+  ,@FullScheduleName = 'Full_load'
+  ,@IncrementScheduleName = NULL
+  ,@Hub_key_list = @Hub_key_list
+  ,@SourceSystemName = 'AdvWorks'
+  ,@SouceTableSchema = 'Sales'
+  ,@SourceTableName = 'SalesOrderHeader'
+GO
+```
 Provide the following parameters to the procedure execution:
 <ul>
  	<li><em>SatelliteOnly</em> - only acceptable values are 'Y' and 'N'. When set to "N", the script will create a Link and Satellite combination. "Y" will cause the script to create a Satellite and hook it up to the specified Link.</li>
@@ -47,7 +83,8 @@ Provide the following parameters to the procedure execution:
 Here is an example of code:
 
 ```sql
-INSERT INTO @Hub_key_list VALUES ('Customer', 'Party', 'PartyID', 'CUST_ID')
+INSERT INTO @Hub_key_list VALUES 
+('Customer', 'Party', 'PartyID', 'CUST_ID')
 , ('Customer', 'Party', 'Party_KeyType', 'CUST_TPE')
 ```
 
@@ -58,8 +95,6 @@ INSERT INTO @Hub_key_list VALUES ('Customer', 'Party', 'PartyID', 'CUST_ID')
  	<li><em>SouceTableSchema</em> - The schema of the source table. In case of SSIS package source, this should be a schema of the source CDC function.</li>
  	<li><em>SourceTableName</em> - The source table name as it is in the stage database.</li>
 </ul>
-The Code can be found at:
 
-<a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/dbo/Stored%20Procedures/ODE_link_sat_config.sql">Create_Link.sql</a>
 
 You may also want to check articles about <a href="http://ode.ninja/how-to-implement-link-in-ode/">general theory on link implementation</a> in ODE, <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-Same-As-Link">how to implement Same-As</a> or hierarchical link and <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-Queries,-used-to-load-Links-often-use-DISTINCT%3F">Why do Queries, used to load Links, often use DISTINCT?</a>
