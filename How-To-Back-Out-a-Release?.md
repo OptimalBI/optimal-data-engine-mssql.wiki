@@ -8,7 +8,7 @@ Note that schedule record cannot be removed if it is active. Cancel the load for
 
 Use the following script to create a list of deletion statements for configuration objects of same release number:
 
-<a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/develop/ode_to_mssql_scripts/Management/Back_Out_Release.sql">Back_Out_Release.sql</a>
+<a href="https://github.com/OptimalBI/optimal-data-engine-mssql-scripts/blob/master/ODE_Admin/Management/Back_Out_Release.sql">Back_Out_Release.sql</a>
 
 If any tables have been physically created in the Data Vault, these tables should be deleted manually.
 
