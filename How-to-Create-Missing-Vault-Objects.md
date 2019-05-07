@@ -1,8 +1,8 @@
-Once you have created a set of new objects (Hubs, Links and Satellites) in Config, you will need to take action to create the actual objects (Hubs, Links and Satellites) in the Vault.
+Once you have created a set of records for new objects (Hubs, Links and Satellites) in Config, you will need to take action to create the physical objects (Hubs, Links and Satellites) in the Vault.
 
 The following script will generate the necessary statements to create the new objects.
 
-Note that it can also be used to Recreate some or all Vault Objects.
+Note that it can also be used to Re-create some or all Vault Objects.
 
 The script can be found at:
 
