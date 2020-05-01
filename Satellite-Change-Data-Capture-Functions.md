@@ -11,4 +11,4 @@ Use the stored procedure from <a href="https://github.com/OptimalBI/optimal-data
 
 Note that these functions could only be generated for ensemble satellites. Link satellites have different functionality.
 
-Find out how to use these functions in <a href="http://ode.ninja/how-to-implement-cdc-load-for-business-satellite-in-ode-v5/">business satellites data loads</a>.
+Find out how to use these functions in <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-CDC-Load-for-Business-Satellite">business satellites data loads</a>.
