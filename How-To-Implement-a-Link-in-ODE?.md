@@ -9,4 +9,4 @@ Link source tables should have no duplicate rows. It makes sense that, if this t
 Hub key columns must be hooked up to the link source columns. If hub key doesn't exist at the time of link load, it will be created and linked. This guarantees relationship is recorded even in case of late hub data arrival.
 
 The minimal set of objects for ODE Links:
-<a href="http://ode.ninja/wp-content/uploads/2016/05/Customer-Order-Link.jpg"><img class="wp-image-5715 size-medium" src="http://ode.ninja/wp-content/uploads/2016/05/Customer-Order-Link-296x300.jpg" alt="Customer-Order-Link"  /></a> 
+<a href="https://optimalbi.com/wp-content/uploads/2020/06/Customer-Order-Link.jpg"><img class="wp-image-5715 size-medium" src="https://optimalbi.com/wp-content/uploads/2020/06/Customer-Order-Link.jpg" alt="Customer-Order-Link"  /></a> 
