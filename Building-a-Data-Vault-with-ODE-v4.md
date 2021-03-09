@@ -11,7 +11,7 @@ Make sure you are running the latest version of ODE. [This article](https://gith
 
 Refer a [quick start](http://ode.ninja/quick-start-with-ode-v4/) to build your first Data Vault ensemble based on Adventure Works table in a few minutes.
 
-Ready to start with the real data? Use [this article](https://optimalbi.com/ode_documentation/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v4/) to configure a Hub and Satellite. Then use [this article](https://optimalbi.com/ode_documentation/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v4/) to configure a Link.
+Ready to start with the real data? Use [this article](https://optimalbi.com/ode_documentation/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v4/) to configure a Hub and Satellite. Then use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently-with-ODE-v4) to configure a Link.
 
 # Managing the Data Vault with ODE
 Once Data Vault is configured, [build physical tables](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects).
@@ -23,7 +23,7 @@ ODE engine allows [scheduling the data loads](https://github.com/OptimalBI/optim
 # Other Cool Features
 Use [Metrics Vault](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Metrics-Vault) to audit and capture all the pretty data about your Data Vaults.
 
-Any two Data Vault objects could be [reconciled against each other](https://optimalbi.com/ode_documentation/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v4/), just let ODE know how to match fields from both sides.
+Any two Data Vault objects could be [reconciled against each other](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently-with-ODE-v4), just let ODE know how to match fields from both sides.
 
 # Frequently Asked Questions
 Got stuck? Maybe one of the following articles could help.
@@ -64,7 +64,7 @@ Got stuck? Maybe one of the following articles could help.
 
 ### Delta load
 
-[How To Implement Delta Load](https://optimalbi.com/ode_documentation/how-to-implement-delta-load-in-ode-v4/)
+[How To Implement Delta Load](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-Delta-Load-in-ODE-v4)
 
 ### Release
 
