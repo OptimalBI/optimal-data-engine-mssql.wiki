@@ -1,4 +1,4 @@
-ODE configuration <a href="http://ode.ninja/configuration-release-management/">release mechanism</a> includes a step of writing into the file. We found that some organisations limit developer security permissions, making this function unavailable for them. We have implemented this SSIS package to be used in this case. Configuration data will be copied into the target environment to the ODE Configuration database directly without writing on disk.
+ODE configuration <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Configuration-Release-Management">release mechanism</a> includes a step of writing into the file. We found that some organisations limit developer security permissions, making this function unavailable for them. We have implemented this SSIS package to be used in this case. Configuration data will be copied into the target environment to the ODE Configuration database directly without writing on disk.
 
 SSIS release management package can help with both partial and full releases. Package has a range of execution parameters, so release process could be customised.
 
