@@ -114,7 +114,7 @@ END
 END
 ```
 
-Create <a href="http://ode.ninja/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v5/">hub and satellite as usual</a>. However, set parameter <em>StageLoadType</em> to <em>'ODEcdc'</em> and parameter <em>StagePassLoadTypeToProc</em> to 1.
+Create <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently">hub and satellite as usual</a>. However, set parameter <em>StageLoadType</em> to <em>'ODEcdc'</em> and parameter <em>StagePassLoadTypeToProc</em> to 1.
 
 Now this table could be scheduled in two different loads. Let's say we have created two schedules already:
 
