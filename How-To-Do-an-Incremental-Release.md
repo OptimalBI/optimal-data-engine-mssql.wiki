@@ -1,4 +1,4 @@
-ODE release system supports both small incremental releases and full releases to a next environment. Read more about a <a href="http://ode.ninja/configuration-release-management/">release theory here</a>. Developer can choose a size of the release by setting a release number to configuration records. One release could include any set of Config records.
+ODE release system supports both small incremental releases and full releases to a next environment. Read more about a <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Configuration-Release-Management">release theory here</a>. Developer can choose a size of the release by setting a release number to configuration records. One release could include any set of Config records.
 
 This article is a step-by-step manual on how to do an incremental (partial) release to another ODE_Config database. Records of partial release will be added to or update existing records in target Config database. Note that Config record deletion could not be a part of incremental release. If you remove records from Config tables, this could be applied by the Full release only.
 
