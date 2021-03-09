@@ -55,7 +55,7 @@ EXECUTE [dv_release].[dv_apply_release_config]
 GO
 ```
 
-Now ODE_Config has new configuration data copied from another environment. If there are any new vault tables configured as a part of this release, they should be created afterwards. Use <a href="http://ode.ninja/how-to-create-missing-vault-objects/">this helper script</a> to prepare statements to do this.
+Now ODE_Config has new configuration data copied from another environment. If there are any new vault tables configured as a part of this release, they should be created afterwards. Use <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects">this helper script</a> to prepare statements to do this.
 
 Note that this release process includes ODE_Config objects only, but not staging objects, such as stored procedures. They should be released separately. Microsoft Visual Studio with SQL Server Data Tools could help to do this. Add your staging database to the Visual Studio solution and keep it up to date with your development environment.  Release scripts could be composed by the "Schema compare" tool.
 
