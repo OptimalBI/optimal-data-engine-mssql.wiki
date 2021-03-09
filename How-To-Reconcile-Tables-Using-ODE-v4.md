@@ -42,7 +42,7 @@ INTO [stage].[Payments_Person]
 FROM [AdventureWorks].[Person].[Person]
 GO
 ```
-Use [helper scripts](https://optimalbi.com/ode_documentation/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v4/) to create Person hub and two satellites.
+Use [helper scripts](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently-with-ODE-v4) to create Person hub and two satellites.
 
 Run the stored procedure [dv_integrity].[dv_LeftrightComparison_AdHoc]:
 
