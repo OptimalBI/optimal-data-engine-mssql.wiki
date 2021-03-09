@@ -97,4 +97,4 @@ INSERT INTO @Hub_key_list VALUES
 </ul>
 
 
-You may also want to check articles about <a href="http://ode.ninja/how-to-implement-link-in-ode/">general theory on link implementation</a> in ODE, <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-Same-As-Link">how to implement Same-As</a> or hierarchical link and <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-Queries,-used-to-load-Links-often-use-DISTINCT%3F">Why do Queries, used to load Links, often use DISTINCT?</a>
+You may also want to check articles about <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-a-Link-in-ODE%3F">general theory on link implementation</a> in ODE, <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Implement-Same-As-Link">how to implement Same-As</a> or hierarchical link and <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Why-do-Queries,-used-to-load-Links-often-use-DISTINCT%3F">Why do Queries, used to load Links, often use DISTINCT?</a>
