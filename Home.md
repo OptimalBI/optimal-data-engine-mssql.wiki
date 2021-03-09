@@ -27,7 +27,7 @@ Once your Data Vault is up and running, use [this article](https://github.com/Op
 # Other Cool Features
 Use [Metrics Vault](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Metrics-Vault) to audit and capture all the pretty data about your Data Vaults.
 
-Any two Data Vault objects could be [reconciled against each other](http://ode.ninja/reconcile-tables-using-ode-v4/), just let ODE know how to match fields from both sides.
+Any two Data Vault objects could be [reconciled against each other](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Reconcile-Tables-Using-ODE-v4), just let ODE know how to match fields from both sides.
 
 ODE supports data loads from another data source server via SQL Server Integration Services. [This article describes](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/SSIS-Packages-Data-Load-Type) how to generate SSIS packages with BIML scripts. This functionality could be used for [quick semi-automated Persistent Stage Area](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Persistent-Staging-Area-with-ODE) generation.
 
