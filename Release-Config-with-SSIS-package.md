@@ -24,4 +24,4 @@ Right click on the package in the SQL Server Integration services catalog, choos
 
 In case of failure, follow the links on the execution report to open "All messages" report for the error message.
 <h3>Result</h3>
-This package only copies configuration. As a precaution measure, this package doesn't apply new configuration to Data Vaults automatically. Run <a href="http://ode.ninja/how-to-create-missing-vault-objects/">this script to apply</a> configuration and create new DV structures. If you use staging stored procedures for ETL logic, they should be released to the object server as well.
+This package only copies configuration. As a precaution measure, this package doesn't apply new configuration to Data Vaults automatically. Run <a href="https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects">this script to apply</a> configuration and create new DV structures. If you use staging stored procedures for ETL logic, they should be released to the object server as well.
