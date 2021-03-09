@@ -11,7 +11,7 @@ Refer a [quick start](http://ode.ninja/quick-start/) to build your first Data Va
 
 Ready to start with the real data? Use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently) to configure a Hub and Satellite. Then use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Link-and-Satellite-Quickly-and-Efficiently) to configure a Link.
 
-Want to understand how it all works? Follow [the step by step instruction](Link here) to configure DV objects, source table and hook them together.
+Want to understand how it all works? Follow [the step by step instruction](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Step-by-Step-Configuration-of-a-Data-Source-and-Related-Vault-Structures) to configure DV objects, source table and hook them together.
 
 ## Managing the Data Vault with ODE
 Once DV is configured, [build physical tables](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects).
