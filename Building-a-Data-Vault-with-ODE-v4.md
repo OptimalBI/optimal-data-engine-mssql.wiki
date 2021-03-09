@@ -7,7 +7,7 @@ At the moment ODE only works with MS SQL Server. Refer [here](https://github.com
 Refer [our approach](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Big-List-of-Standards) for ODE Data Vault structure. [This article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Data-Vault-naming-standards) describes ODE DV objects naming convention you can follow.
 
 # Configuring with ODE
-Make sure you are running the latest version of ODE. [This article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/What-Is-My-Current-ODE-Version%3F) helps if you have ODE installed, but you don’t know its version. If your version is ODE v2, some of the following articles are irrelevant to you. Either [upgrade](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Upgrade-ODE) to the latest version or use [ODE v2](https://optimalbi.com/ode_documentation/building-a-data-vault-with-ode-v2/) scripts.
+Make sure you are running the latest version of ODE. [This article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/What-Is-My-Current-ODE-Version%3F) helps if you have ODE installed, but you don’t know its version. If your version is ODE v2, some of the following articles are irrelevant to you. Either [upgrade](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-To-Upgrade-ODE) to the latest version or use [ODE v2](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Building-a-Data-Vault-with-ODE-v2) scripts.
 
 Refer a [quick start](http://ode.ninja/quick-start-with-ode-v4/) to build your first Data Vault ensemble based on Adventure Works table in a few minutes.
 
