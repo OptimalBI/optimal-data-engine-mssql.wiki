@@ -45,7 +45,7 @@ WHERE [ModifiedDate] >= CASE WHEN @Load_Type = 'Delta' --Values are Delta and Fu
 END
 GO
 ```
-Stage table [Stage].[Sales_Customer] is a source for Data Vault hub h_Sales_Customer and satellite s_Sales_Customer. [Follow the instructions](https://optimalbi.com/ode_documentation/step-by-step-configuration-of-a-data-source-and-related-vault-structures/) if you don’t know how to create them.
+Stage table [Stage].[Sales_Customer] is a source for Data Vault hub h_Sales_Customer and satellite s_Sales_Customer. [Follow the instructions](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Step-by-Step-Configuration-of-a-Data-Source-and-Related-Vault-Structures) if you don’t know how to create them.
 
 Now create two schedules, one for each type of load. [Read more about task scheduling feature here}(https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/Task-Scheduling).
 
