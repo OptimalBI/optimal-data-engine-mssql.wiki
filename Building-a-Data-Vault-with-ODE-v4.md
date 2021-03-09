@@ -11,7 +11,7 @@ Make sure you are running the latest version of ODE. [This article](https://gith
 
 Refer a [quick start](http://ode.ninja/quick-start-with-ode-v4/) to build your first Data Vault ensemble based on Adventure Works table in a few minutes.
 
-Ready to start with the real data? Use [this article](https://optimalbi.com/ode_documentation/how-to-create-a-hub-and-satellite-quickly-and-efficiently-with-ode-v4/) to configure a Hub and Satellite. Then use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently-with-ODE-v4) to configure a Link.
+Ready to start with the real data? Use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Hub-and-Satellite-Quickly-and-Efficiently-with-ODE-v4) to configure a Hub and Satellite. Then use [this article](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-a-Link-and-Satellite-Quickly-and-Efficiently) to configure a Link.
 
 # Managing the Data Vault with ODE
 Once Data Vault is configured, [build physical tables](https://github.com/OptimalBI/optimal-data-engine-mssql/wiki/How-to-Create-Missing-Vault-Objects).
